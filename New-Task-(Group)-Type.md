@@ -26,4 +26,3 @@ Execute the following steps to add form components for your task type:
    ```typescript
    { name: 'sql', supportedTaskGroupTypes: ['sql'], component: TaskTypeSqlComponent, submissionTemplate: 'SELECT * FROM test;', supportsDescriptionGeneration: false, submissionInputLanguage: 'sql' }
    ```
-4. If required, create a new service in the `src/app/api/services` directory, but do not modify existing ones.
