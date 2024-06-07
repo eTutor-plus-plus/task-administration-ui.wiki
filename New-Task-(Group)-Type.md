@@ -26,3 +26,4 @@ Execute the following steps to add form components for your task type:
    ```typescript
    { name: 'sql', supportedTaskGroupTypes: ['sql'], component: TaskTypeSqlComponent, submissionTemplate: 'SELECT * FROM test;', supportsDescriptionGeneration: false, submissionInputLanguage: 'sql' }
    ```
+4. Add the translations to the according translation files located in `src/i18n`. For task-group translations add a new entry in the `task-group-types-de.json` and `task-group-types-en.json`. For task translations add a new entry in the `task-types-de.json` and `task-types-en.json`. The key of the new entry must match your task(-group)-type.
